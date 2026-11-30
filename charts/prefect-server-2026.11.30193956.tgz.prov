@@ -1,0 +1,57 @@
+-----BEGIN PGP SIGNED MESSAGE-----
+Hash: SHA512
+
+apiVersion: v2
+appVersion: 3.9.6
+dependencies:
+- - name: common
+  repository: https://charts.bitnami.com/bitnami
+  tags:
+  - bitnami-common
+  version: 2.41.0
+- - condition: postgresql.enabled
+  name: postgresql
+  repository: https://charts.bitnami.com/bitnami
+  version: 12.12.10
+- - condition: redis.enabled
+  name: redis
+  repository: https://charts.bitnami.com/bitnami
+  version: 28.3.16
+description: Prefect server application bundle
+home: https://github.com/PrefectHQ
+maintainers:
+- - email: jamie@prefect.io
+  name: jamiezieziula
+- - email: jimi@prefect.io
+  name: jimid27
+- - email: edward@prefect.io
+  name: parkedwards
+- - email: mitchell@prefect.io
+  name: mitchnielsen
+name: prefect-server
+sources:
+- - https://github.com/PrefectHQ/prefect-helm
+type: application
+version: 2026.11.30193956
+
+...
+files:
+  prefect-server-2026.11.30193956.tgz: sha256:9f678cd099502517801af47e9c6092ab2004d272822ef2a765712a5a9d3827bf
+
+-----BEGIN PGP SIGNATURE-----
+
+wsG5BAEBCgBtBYJrDdEkCRCNvdpwdMQMakUUAAAAAAAcACBzYWx0QG5vdGF0aW9u
+cy5vcGVucGdwanMub3JnMtyN1OBMSW0XGhxhZh6Kd7vlDaxtEtOV/Sdp4bobDYoW
+IQQGKqLP77KgLVSXW1KNvdpwdMQMagAApaYQAIHILGFNcFqYKF3nyt7LDMbc7Ndh
+Z8Pcd5DLfBF1h3wmlL/IJLiZVDYNrQ9WKDdDuVy5gt4TYN/tHbjauKZREYRpMOIw
+jxsktkqeQFQ0BeUstn+NKGXQBWLBhHdx1DjH0TIuO2UGe9WIpM6/dqJurdhiZmFv
+4D8FtfmgrrvjGAuPal+tA9S7WjtBmBF04cXujY06JFj9EYoSQhB3WlVu0AN5WRrp
++P/he5nABU94nnrfYxv+AWt4/EUVqrbJuJG3/J5izxCfNbPU0UkxqugpIyeSquR2
+QygndZYYLDU6hKdBPBuieXrTwIyZ/xdMW5m78JEgp68dr6fz+wBeGn5ShqEQdJfc
+YKMLoXuzhkA/nvjg7tMhZB7ADoqQXSq2+w0nQXgJJwwDg1gQBBvobi9as+ggL+nP
+raB8FfL00mGUKJo0r23JqY/lVS8zUbw2+tHj2Pb0Vj5SThQ9m6CgQXT298UVE/jU
+lYoXuz8YlNCm8UiOicD5KrNpnpUoft6Vxh/eeLfuhL9IADt5o/XSKO60KQnInezJ
+1DSuyNljgR+RcdAv8ROxuNpHDJuhBGVtd3/bBlt3qhsBsQQUu1mXSt7O9MToKxae
+IzRt4e3/oCO/m87u+3A6owb5yo7jmeinO9N6v40LBBx9kphvr+wYgfPB7XSZrBfh
+Om+iBmVmPQSO27LH
+-----END PGP SIGNATURE-----
