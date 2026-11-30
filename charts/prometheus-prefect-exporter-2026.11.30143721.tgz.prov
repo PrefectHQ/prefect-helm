@@ -1,0 +1,51 @@
+-----BEGIN PGP SIGNED MESSAGE-----
+Hash: SHA512
+
+apiVersion: v2
+appVersion: 5.2.0
+dependencies:
+- - name: common
+  repository: https://charts.bitnami.com/bitnami
+  tags:
+  - bitnami-common
+  version: 2.41.0
+description: A Helm chart to deploy Prometheus Prefect Exporter
+home: https://github.com/PrefectHQ
+keywords:
+- - prometheus-prefect-exporter
+maintainers:
+- - email: jamie@prefect.io
+  name: jamiezieziula
+- - email: jimi@prefect.io
+  name: jimid27
+- - email: edward@prefect.io
+  name: parkedwards
+- - email: mitchell@prefect.io
+  name: mitchnielsen
+name: prometheus-prefect-exporter
+sources:
+- - https://github.com/PrefectHQ/prefect-helm
+type: application
+version: 2026.11.30143721
+
+...
+files:
+  prometheus-prefect-exporter-2026.11.30143721.tgz: sha256:e8c28810f4adf4962ae4b608e2d22c670a6f01d57d1be6783be88c778f1d0e7d
+
+-----BEGIN PGP SIGNATURE-----
+
+wsG5BAEBCgBtBYJrDYoqCRCNvdpwdMQMakUUAAAAAAAcACBzYWx0QG5vdGF0aW9u
+cy5vcGVucGdwanMub3JnyWd+Dfiy+KJeqlRrtkkdlcP8sK7ayzmJ5FhANq4KL7YW
+IQQGKqLP77KgLVSXW1KNvdpwdMQMagAALVEQAJFrKO95/orrrTVojQsyZBYd2WgL
+uJSnBKzVAk+Fhr7ljCFQAEWyKewzK9ZO8DXXobrpKbJwKRX9/SdQV8TX0dtAbVAt
+0zwMBf8nhO3OXLc7RFwMfrta0Q2L0QcgHjMFIEdClPWGmyEUte4yilZ9ZjY0K/XM
+uxgh9sMQHEp5B+rLjGeqY1EFh9F552ArY+9KwWrsxqSm/MVm8vYpFszPEwKsuFhu
+rsOzRk5roCUa/34s6YNy9D9kBXe4LQJzYodlXsWziEUYkCbM/BN41b9iUArYVz+M
+32psDhS1lfm7ZTtqgdPIFwXcWK7vC/r/IalQO/egB4mYGDk8TC49T8mqOx2V7SJc
+e/DJNPER5dmO2HE+qCafe+qDIixX07HjWate/0/bNQOOG076EdunQkRl1N4Kzuok
+lmAiBKcdgMNmcZDx9V1gH/X3vjN1QNuWKcY+sJ4099+tRhi9qOMq8f7AROFgLNYP
+RAwi9ybn86SPp3w/GCadG0kI6C8/WcxJYQErnWfocAwclcmkFklCRsRrKYG0RmPB
+xzcUnAqdtpHYM0O6B3wa2rlFmzy8VQMm29CfCxpibmiNUASLc0P9wrMnDE/OIf5Q
+a62M8SfZ5tqIZ3uKiF+R1WaCqOewvXUhzDBhLNmsQr+XVD6EW6P13bjFCVoYcXdK
+eoyMqEFbOaP39ETp
+-----END PGP SIGNATURE-----
