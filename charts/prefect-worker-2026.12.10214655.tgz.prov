@@ -1,0 +1,49 @@
+-----BEGIN PGP SIGNED MESSAGE-----
+Hash: SHA512
+
+apiVersion: v2
+appVersion: 3.9.8
+dependencies:
+- - name: common
+  repository: https://charts.bitnami.com/bitnami
+  tags:
+  - bitnami-common
+  version: 2.41.0
+description: Prefect Worker application bundle
+home: https://github.com/PrefectHQ
+maintainers:
+- - email: jamie@prefect.io
+  name: jamiezieziula
+- - email: jimi@prefect.io
+  name: jimid27
+- - email: edward@prefect.io
+  name: parkedwards
+- - email: mitchell@prefect.io
+  name: mitchnielsen
+name: prefect-worker
+sources:
+- - https://github.com/PrefectHQ/prefect-helm
+type: application
+version: 2026.12.10214655
+
+...
+files:
+  prefect-worker-2026.12.10214655.tgz: sha256:4e8bc746581e2bb6f308fe37c6a87ea72db61d868f1c0c3012d074db2dc76632
+
+-----BEGIN PGP SIGNATURE-----
+
+wsG5BAEBCgBtBYJrGx3YCRCNvdpwdMQMakUUAAAAAAAcACBzYWx0QG5vdGF0aW9u
+cy5vcGVucGdwanMub3JnFQB1EqzTvuf/0UtUtpyXqyT+mQc0GDFAH7xBoxZjQREW
+IQQGKqLP77KgLVSXW1KNvdpwdMQMagAAhGMQAJM6HxzuP8yHvr/885E+bbZlpoDL
+hPiStKzrY4fCBHnnvRHWmSv3mr+j1bohFF31Vpr+LiLQytey9zNiW+2TDwjl5IF+
+EoucqC8VvIgqstB7Uu0QCSyZesW53WjLdKFIdATNboo2/O+eFcwJsAaw77CMgv6i
+HqmhvHgBVGLXo9nbuiaBsxg+TpPgYy7S2YjDHCyhniZzs8QeX/lOOYvgvbDVDDBe
+g5TkcXOyg9BKYDjQpG1T27rpNqNZSgAvyl3GWr6tVh9LWsJC5Y8bFCmFdpa8Yzj3
+pRKCC3QWGJSGha/x1ghyIBolfBwgjl26uHc1ybhlai2srWGbuXK+PirYqEFzx8fT
+9AncqHt4xSJB19yTjyA8W2OqpF1WUmBRSfWzWI7sixdfHWGKhHxwzZMHT+MRWJO5
+laUAMizO+5EPQg8SjDusHL6TzVypusGCq8ql9XHPRCeFDmdPTL+jhzCA6u3OV48g
+RYFVIQZwOXkO68KVVFaeTsrbdm+30BaVFAwCBLE4wuIPfJ3IdKpPqZ63yiKONbfL
+VBcXgHGxfRKZLo7DX0NK998lHVawZM2NRvADY0DTBcC7OOBLkD1PvIbZD/wSNxfv
+/urXpyAPNihqKJXaOpdjxvO/WnCTV5OGRLJxXkGgRvcW2zl7q5EYhYk4bxON6zZz
+yPCzEqi8ZOZMh1Wc
+-----END PGP SIGNATURE-----
